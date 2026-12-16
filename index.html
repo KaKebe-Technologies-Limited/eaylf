@@ -9,7 +9,7 @@
   <meta property="og:description" content="Championing meaningful youth participation in regional integration, ethical leadership, peace, and sustainable development.">
   <meta property="og:type" content="website">
   <title>EAYLF — East Africa Young Leaders Forum</title>
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=5">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <meta name="theme-color" content="#12294A">
@@ -73,31 +73,7 @@
   <div class="hero-overlay"></div>
   <div class="hero-color-bar"></div>
 
-  <!-- Right logo -->
-  <div class="hero-logo-side">
-    <div class="hero-logo-circle">
-      <img src="assets/logo.png" alt="EAYLF"
-           onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('beforeend',`
-             <svg viewBox='0 0 200 200' width='240' height='240'>
-               <circle cx='100' cy='100' r='92' fill='none' stroke='rgba(245,168,0,0.3)' stroke-width='2' stroke-dasharray='8,6'/>
-               <circle cx='100' cy='100' r='70' fill='rgba(255,255,255,0.06)'/>
-               <circle cx='100' cy='8'  r='8' fill='%23F4B400'/>
-               <circle cx='100' cy='192' r='8' fill='%23F4B400'/>
-               <circle cx='8'  cy='100' r='8' fill='%231B8A5A'/>
-               <circle cx='192' cy='100' r='8' fill='%231B8A5A'/>
-               <circle cx='35' cy='35'  r='7' fill='%23C0392B'/>
-               <circle cx='165' cy='35' r='7' fill='%231B8A5A'/>
-               <circle cx='35' cy='165' r='7' fill='%23F4B400'/>
-               <circle cx='165' cy='165' r='7' fill='%23C0392B'/>
-               <circle cx='100' cy='100' r='46' fill='%231B8A5A'/>
-               <text x='100' y='95' text-anchor='middle' fill='white' font-size='11' font-weight='700' font-family='Montserrat,sans-serif' letter-spacing='1'>EAST AFRICA</text>
-               <text x='100' y='112' text-anchor='middle' fill='%23F4B400' font-size='16' font-weight='900' font-family='Montserrat,sans-serif'>EAYLF</text>
-             </svg>`
-           );">
-    </div>
-  </div>
-
-  <div class="container">
+  <div class="container hero-inner">
     <div class="hero-content">
       <div class="hero-eyebrow">East African Community</div>
       <h1>Empowering the Next Generation of <span class="accent-word">East African</span> Leaders</h1>
@@ -120,9 +96,24 @@
           <span class="lbl">Program Pillars</span>
         </div>
         <div class="hero-stat">
-          <span class="num" data-count="2024">2024</span>
+          <span class="num" data-count="2024" data-plain="1">2024</span>
           <span class="lbl">Year Founded</span>
         </div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hv-photo">
+        <img src="assets/group-photo.jpg" alt="">
+      </div>
+      <div class="hv-logo"><img src="assets/logo.png" alt=""></div>
+      <div class="hv-card hv-card--info">
+        <span class="hv-kicker">Inaugural Forum</span>
+        <strong>Kampala, Uganda</strong>
+        <span class="hv-sub">200+ young leaders, policymakers &amp; partners</span>
+      </div>
+      <div class="hv-card hv-card--chip">
+        <span class="hv-dot"></span> Youth voices at the table
       </div>
     </div>
   </div>
@@ -162,10 +153,10 @@
     <div class="about-split">
       <div class="about-photo-stack reveal-left">
         <div class="about-photo-main">
-          <img src="https://images.unsplash.com/photo-1584365098838-50ccef838f4a?auto=format&fit=crop&w=1400&q=75" alt="EAYLF young leaders" loading="lazy" style="object-position:center;">
+          <img src="assets/youth-group.jpg" alt="EAYLF young leaders" loading="lazy" style="object-position:center;">
         </div>
         <div class="about-photo-inset">
-          <img src="https://images.unsplash.com/photo-1761666519882-59ab0dbe5059?auto=format&fit=crop&w=900&q=75" alt="Collaboration" loading="lazy">
+          <img src="assets/workshop-participants.jpg" alt="Collaboration" loading="lazy">
         </div>
         <div class="about-stat-chip">
           200+ Leaders<br><span>at our first forum</span>
@@ -188,13 +179,19 @@
 
 <!-- ============================================================ SIX PILLARS -->
 <section class="section-pad pillars-bg">
-  <div class="container">
-    <div class="text-center reveal">
+  <div class="container pillars-layout">
+    <div class="pillars-intro reveal-left">
       <span class="badge">Our Framework</span>
       <h2 class="section-title">Six Pillars of Action</h2>
-      <p class="section-subtitle">Our programs are organized around six strategic areas driving regional youth development and integration.</p>
+      <p class="pillars-lead">Our programs are organized around six strategic areas driving regional youth development and integration.</p>
+      <ul class="pillars-points">
+        <li><span>01</span> Grounded in EAC youth priorities</li>
+        <li><span>02</span> Delivered with partners in every member state</li>
+        <li><span>03</span> Led by young people, for young people</li>
+      </ul>
+      <a href="programs.html" class="btn btn-green">See How We Work</a>
     </div>
-    <div class="pillars-grid">
+    <div class="pillars-grid pillars-grid--2">
 
       <div class="pillar-card reveal d1">
         <div class="pillar-icon-wrap" style="background:rgba(18,41,74,.07);">
@@ -273,10 +270,12 @@
 <!-- ============================================================ IMPACT BANNER -->
 <section class="impact-banner">
   <div class="eac-line"></div>
-  <div class="container">
-    <span class="badge" style="background:rgba(245,168,0,.18);color:var(--gold);">Shape the Future</span>
-    <h2>Ready to Shape the Future of East Africa?</h2>
-    <p>Join thousands of young leaders driving integration, peace, and development across the region.</p>
+  <div class="container impact-split">
+    <div class="impact-text">
+      <span class="badge" style="background:rgba(245,168,0,.18);color:var(--gold);">Shape the Future</span>
+      <h2>Ready to Shape the Future of East Africa?</h2>
+      <p>Join thousands of young leaders driving integration, peace, and development across the region.</p>
+    </div>
     <div class="btn-row">
       <a href="get-involved.html" class="btn btn-primary btn-lg">Become a Member</a>
       <a href="get-involved.html#partner" class="btn btn-outline-white btn-lg">Partner With Us</a>
@@ -287,10 +286,15 @@
 <!-- ============================================================ LATEST NEWS -->
 <section class="section-pad">
   <div class="container">
-    <div class="text-center reveal" style="margin-bottom:52px;">
-      <span class="badge">Stay Updated</span>
-      <h2 class="section-title">Latest Opportunities &amp; News</h2>
-      <p class="section-subtitle">Discover the newest scholarships, events, and updates from across the East African region.</p>
+    <div class="section-head-split reveal">
+      <div>
+        <span class="badge">Stay Updated</span>
+        <h2 class="section-title">Latest Opportunities &amp; News</h2>
+      </div>
+      <div class="shs-side">
+        <p>Discover the newest scholarships, events, and updates from across the East African region.</p>
+        <a href="opportunities.html" class="link-arrow">View all opportunities <span>&rarr;</span></a>
+      </div>
     </div>
     <div class="news-grid-3">
       <div class="news-card reveal d1">
@@ -317,7 +321,7 @@
       </div>
       <div class="news-card reveal d3">
         <div class="news-card-img">
-          <img src="https://images.unsplash.com/photo-1785355805901-36633b1ad494?auto=format&fit=crop&w=900&q=75" alt="Climate Action Fellowship" loading="lazy">
+          <img src="assets/youth-assembly.jpg" alt="Climate Action Fellowship" loading="lazy">
         </div>
         <div class="news-card-body">
           <span class="news-tag">Fellowship</span>
@@ -327,28 +331,53 @@
         </div>
       </div>
     </div>
-    <div class="text-center" style="margin-top:40px;">
-      <a href="opportunities.html" class="btn btn-outline-navy">View All Opportunities</a>
-    </div>
   </div>
 </section>
 
 <!-- ============================================================ REGIONAL PRESENCE -->
-<section class="section-pad-sm" style="background:var(--bg-light);">
-  <div class="container">
-    <div class="text-center reveal" style="margin-bottom:16px;">
+<section class="section-pad region-section">
+  <div class="container region-layout">
+    <div class="region-intro reveal-left">
       <span class="badge">Our Reach</span>
       <h2 class="section-title">Spanning the East African Region</h2>
-      <p class="section-subtitle" style="margin-bottom:0;">Headquartered in Kampala, Uganda — active across 7 EAC member states.</p>
+      <p>Headquartered in Kampala, Uganda — active across 7 EAC member states, connecting young leaders from capital cities to rural communities.</p>
+      <div class="region-hq">
+        <img src="assets/logo.png" alt="">
+        <div><strong>EAYLF Secretariat</strong><span>Kampala, Uganda</span></div>
+      </div>
     </div>
-    <div class="countries-row reveal">
-      <div class="country-pill"><span class="flag">&#127482;&#127468;</span> Uganda <span class="hq">HQ</span></div>
-      <div class="country-pill"><span class="flag">&#127472;&#127466;</span> Kenya</div>
-      <div class="country-pill"><span class="flag">&#127481;&#127487;</span> Tanzania</div>
-      <div class="country-pill"><span class="flag">&#127479;&#127484;</span> Rwanda</div>
-      <div class="country-pill"><span class="flag">&#127463;&#127470;</span> Burundi</div>
-      <div class="country-pill"><span class="flag">&#127464;&#127465;</span> DR Congo</div>
-      <div class="country-pill"><span class="flag">&#127480;&#127480;</span> South Sudan</div>
+    <div class="country-grid reveal-right">
+        <div class="country-card is-hq">
+          <span class="cc-code cc-navy">UG</span>
+          <div><strong>Uganda</strong><small>Headquarters · Kampala</small></div>
+        </div>
+        <div class="country-card">
+          <span class="cc-code cc-green">KE</span>
+          <div><strong>Kenya</strong><small>Nairobi</small></div>
+        </div>
+        <div class="country-card">
+          <span class="cc-code cc-blue">TZ</span>
+          <div><strong>Tanzania</strong><small>Dodoma</small></div>
+        </div>
+        <div class="country-card">
+          <span class="cc-code cc-gold">RW</span>
+          <div><strong>Rwanda</strong><small>Kigali</small></div>
+        </div>
+        <div class="country-card">
+          <span class="cc-code cc-orange">BI</span>
+          <div><strong>Burundi</strong><small>Gitega</small></div>
+        </div>
+        <div class="country-card">
+          <span class="cc-code cc-blue">CD</span>
+          <div><strong>DR Congo</strong><small>Kinshasa</small></div>
+        </div>
+        <div class="country-card">
+          <span class="cc-code cc-green">SS</span>
+          <div><strong>South Sudan</strong><small>Juba</small></div>
+        </div>
+        <a href="get-involved.html" class="country-card country-card--cta">
+          <strong>Your country?</strong><small>Join the network &rarr;</small>
+        </a>
     </div>
   </div>
 </section>
@@ -427,6 +456,6 @@
 </footer>
 
 <button class="back-to-top" aria-label="Back to top">&#8593;</button>
-<script src="js/main.js?v=2"></script>
+<script src="js/main.js?v=3"></script>
 </body>
 </html>

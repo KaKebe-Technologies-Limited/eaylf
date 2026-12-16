@@ -1478,3 +1478,177 @@ select.form-control { cursor: pointer; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
 img { background-color: var(--bg-mid); }
 .nav-logo-box img, .footer-logo-img, .team-avatar-mark, .loader-logo-wrap img, .hero-logo-circle img { background-color: transparent; }
+
+/* ======================================================
+   HOME — REFINED LAYOUTS (v2)
+   ====================================================== */
+
+/* ---- Hero: two-column, aligned to the container ---- */
+.hero { min-height: max(100vh, 720px); }
+.hero-inner {
+  position: relative; z-index: 2; width: 100%;
+  display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, .92fr);
+  gap: 64px; align-items: center;
+  padding-top: 132px; padding-bottom: 88px;
+}
+.hero-inner .hero-content { padding: 0; max-width: 640px; }
+.hero h1 { font-size: clamp(2.25rem, 4.4vw, 3.6rem); }
+.hero-stats { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 0; }
+.hero-stat { padding-right: 32px; margin-right: 32px; border-right: 1px solid rgba(255,255,255,.14); }
+.hero-stat:last-child { border-right: 0; margin-right: 0; padding-right: 0; }
+
+.hero-visual { position: relative; height: 500px; }
+.hv-photo {
+  position: absolute; inset: 0 0 0 48px;
+  border-radius: 28px; overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,.45);
+  border: 1px solid rgba(255,255,255,.18);
+}
+.hv-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.hv-photo::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(18,41,74,0) 45%, rgba(11,28,53,.75) 100%);
+}
+.hv-logo {
+  position: absolute; left: 0; top: 36px;
+  width: 116px; height: 116px; border-radius: 50%;
+  background: var(--white); padding: 12px;
+  box-shadow: 0 16px 40px rgba(0,0,0,.35);
+  animation: heroLogoFloat 7s ease-in-out infinite;
+}
+.hv-logo img { width: 100%; height: 100%; object-fit: contain; background: transparent; }
+.hv-card {
+  position: absolute; z-index: 2;
+  background: rgba(255,255,255,.96); color: var(--navy);
+  border-radius: 16px; box-shadow: 0 18px 44px rgba(0,0,0,.28);
+}
+.hv-card--info {
+  left: 0; bottom: 40px; padding: 18px 22px 18px 20px; max-width: 280px;
+  border-left: 5px solid var(--gold);
+}
+.hv-kicker {
+  display: block; font-family: 'Montserrat', sans-serif; font-size: .68rem; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin-bottom: 4px;
+}
+.hv-card--info strong { display: block; font-family: 'Montserrat', sans-serif; font-size: 1.15rem; font-weight: 800; line-height: 1.2; }
+.hv-sub { display: block; font-size: .82rem; color: var(--text-mid); margin-top: 4px; line-height: 1.5; }
+.hv-card--chip {
+  right: 22px; top: 22px; padding: 10px 16px;
+  font-family: 'Montserrat', sans-serif; font-size: .78rem; font-weight: 700;
+  display: flex; align-items: center; gap: 8px; border-radius: 50px;
+}
+.hv-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(19,146,91,.18); }
+
+/* ---- Split section heading (left title, right text + link) ---- */
+.section-head-split {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  gap: 48px; align-items: end; margin-bottom: 48px;
+  padding-bottom: 28px; border-bottom: 1px solid var(--border);
+}
+.section-head-split .section-title { margin-bottom: 0; }
+.shs-side p { color: var(--text-mid); margin-bottom: 12px; line-height: 1.75; }
+.link-arrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: .9rem; color: var(--green);
+}
+.link-arrow span { transition: transform var(--transition); }
+.link-arrow:hover { color: var(--navy); }
+.link-arrow:hover span { transform: translateX(4px); }
+
+/* ---- Pillars: intro column + 2-column card grid ---- */
+.pillars-layout {
+  display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  gap: 64px; align-items: start;
+}
+.pillars-intro { position: sticky; top: 120px; }
+.pillars-lead { color: var(--text-mid); font-size: 1.0625rem; line-height: 1.8; margin-bottom: 28px; }
+.pillars-points { margin-bottom: 32px; border-top: 1px solid var(--border); }
+.pillars-points li {
+  display: flex; align-items: center; gap: 14px;
+  padding: 14px 0; border-bottom: 1px solid var(--border);
+  font-weight: 600; color: var(--navy); font-size: .94rem;
+}
+.pillars-points li span {
+  font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: .78rem; color: var(--gold);
+  width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center; background: rgba(245,168,0,.12);
+}
+.pillars-grid--2 { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.pillars-grid--2 .pillar-card { padding: 30px 26px; }
+
+/* ---- Impact banner: text left, buttons right ---- */
+.impact-banner { text-align: left; padding: 76px 0; }
+.impact-split {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  gap: 48px; align-items: center; position: relative;
+}
+.impact-banner .impact-text p { margin: 0; max-width: 560px; }
+.impact-banner .impact-text h2 { margin-bottom: 12px; }
+.impact-banner .btn-row { justify-content: flex-end; }
+
+/* ---- Regional presence: intro + country grid ---- */
+.region-section { background: var(--bg-light); }
+.region-layout {
+  display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: 64px; align-items: center;
+}
+.region-intro p { color: var(--text-mid); font-size: 1.0625rem; line-height: 1.8; margin-bottom: 28px; }
+.region-hq {
+  display: inline-flex; align-items: center; gap: 14px;
+  background: var(--white); border: 1px solid var(--border); border-radius: 16px;
+  padding: 12px 20px 12px 12px; box-shadow: var(--shadow-sm);
+}
+.region-hq img { width: 48px; height: 48px; background: transparent; }
+.region-hq strong { display: block; font-family: 'Montserrat', sans-serif; color: var(--navy); font-size: .95rem; }
+.region-hq span { font-size: .85rem; color: var(--text-mid); }
+.country-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.country-card {
+  display: flex; align-items: center; gap: 14px;
+  background: var(--white); border: 1px solid var(--border); border-radius: 14px;
+  padding: 16px 18px; transition: all var(--transition);
+}
+.country-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: transparent; }
+.country-card strong { display: block; font-family: 'Montserrat', sans-serif; color: var(--navy); font-size: .95rem; line-height: 1.3; }
+.country-card small { color: var(--text-mid); font-size: .8rem; }
+.country-card.is-hq { border: 2px solid var(--green); background: rgba(19,146,91,.05); }
+.country-card.is-hq small { color: var(--green); font-weight: 600; }
+.cc-code {
+  width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: .8rem; color: var(--white);
+}
+.cc-navy { background: var(--navy); } .cc-green { background: var(--green); }
+.cc-blue { background: var(--blue); } .cc-gold { background: var(--gold); color: var(--navy); }
+.cc-orange { background: var(--orange); }
+.country-card--cta {
+  flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px;
+  background: var(--navy); border-color: var(--navy);
+}
+.country-card--cta strong { color: var(--white); }
+.country-card--cta small { color: var(--gold); font-weight: 600; }
+
+/* ---- Responsive ---- */
+@media (max-width: 1100px) {
+  .hero-inner { gap: 40px; }
+  .hero-visual { height: 440px; }
+  .pillars-layout { grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 44px; }
+}
+@media (max-width: 992px) {
+  .hero-inner { grid-template-columns: 1fr; padding-top: 120px; }
+  .hero-visual { display: none; }
+  .pillars-layout, .region-layout, .section-head-split { grid-template-columns: 1fr; gap: 32px; }
+  .pillars-intro { position: static; }
+  .impact-split { grid-template-columns: 1fr; gap: 28px; }
+  .impact-banner .btn-row { justify-content: flex-start; }
+}
+@media (max-width: 640px) {
+  .hero-stats { grid-template-columns: repeat(2, auto); row-gap: 22px; }
+  .hero-stat:nth-child(2) { border-right: 0; margin-right: 0; padding-right: 0; }
+  .pillars-grid--2, .country-grid { grid-template-columns: 1fr; }
+  .section-head-split { padding-bottom: 20px; margin-bottom: 32px; }
+}
+.hero-stat .lbl { white-space: nowrap; display: block; }
+.hero-stat { padding-right: 28px; margin-right: 28px; }
+@media (max-width: 1200px) { .hero-stat { padding-right: 20px; margin-right: 20px; } .hero-stat .lbl { font-size: .7rem; } }
+.team-photo { height: 300px; }
+.team-photo img { object-position: center 18%; }

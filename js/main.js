@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let cur = 0;
       const t = setInterval(() => {
         cur = Math.min(cur + step, target);
-        el.textContent = Math.floor(cur).toLocaleString() + suffix;
+        el.textContent = (el.dataset.plain ? String(Math.floor(cur)) : Math.floor(cur).toLocaleString()) + suffix;
         if (cur >= target) clearInterval(t);
       }, 16);
     }, { threshold: 0.5 });
